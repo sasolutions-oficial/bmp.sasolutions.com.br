@@ -141,7 +141,7 @@ export const ConfigModal = ({ isVisible, onHide }) => {
                 max={30}
                 value={timePerRound}
                 onChange={(e) => {
-                  const value = e.target.value;
+                  const value = Number(e.target.value);
                   set({
                     timePerRound: value,
                   });

@@ -4,14 +4,20 @@ import { useStore } from "../../../store/global";
 import { useColors } from "../../../hooks";
 import { styles } from "./styles";
 
-export const Board = ({ onPlayerFinishRound, disabledCell }) => {
+export const Board = ({
+  onPlayerFinishRound,
+  disabledCell,
+  className = "",
+}) => {
   const { currentTurn, boardColor } = useStore((state) => state);
   const { getCellColor, getPieceColor } = useColors();
   const getPlayer = (index) =>
     currentTurn?.find((round) => Number(round.position) === Number(index));
 
   return (
-    <section className={`${styles.board.container} bg-[${boardColor}]`}>
+    <section
+      className={`${styles.board.container} bg-[${boardColor}] ${className}`}
+    >
       <div className={styles.board.cellContainer}>
         {emptyRowArray.map((_, index) => (
           <Cell
