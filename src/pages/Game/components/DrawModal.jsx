@@ -15,6 +15,7 @@ export const DrawModal = ({
         <Board
           disabledCell={disabled}
           onPlayerFinishRound={onPlayerFinishRound}
+          className="!bg-inherit"
         />
         <p className={styles.drawModal.message}>Ninguém venceu</p>
       </div>

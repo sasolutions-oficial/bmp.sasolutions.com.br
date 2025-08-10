@@ -17,6 +17,7 @@ export const VictoryModal = ({
         <Board
           disabledCell={disabled}
           onPlayerFinishRound={onPlayerFinishRound}
+          className="!bg-inherit"
         />
         <p className={styles.victoryModal.winner}>{roundWinner}</p>
         <p className={styles.victoryModal.message}>Venceu</p>
