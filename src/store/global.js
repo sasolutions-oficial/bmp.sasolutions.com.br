@@ -22,7 +22,8 @@ export const { StoreProvider, useStore } = createStore(
     roundWinner: "",
     pieceWinner: "",
     champion: null,
-    maxRoundsPerTurn: 2,
+    maxRoundsPerTurn: 11,
+    isVisibleConfig: false,
   },
   {
     storageKey: "tic_tac_toe",
